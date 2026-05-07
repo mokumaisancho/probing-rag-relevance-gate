@@ -1,0 +1,1178 @@
+{
+  "directional": {
+    "gate": "directional",
+    "noise_robustness": {
+      "0.0": {
+        "noise_ratio": 0.0,
+        "total": 20,
+        "gate_passed": 3,
+        "gate_pass_rate": 0.15,
+        "results": [
+          {
+            "id": 0,
+            "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+            "verdict": "abstain",
+            "confidence": 0.2754688262939453
+          },
+          {
+            "id": 1,
+            "query": "The genre of the drama \"Good Sam\" is what?",
+            "verdict": "abstain",
+            "confidence": 0.42878788709640503
+          },
+          {
+            "id": 2,
+            "query": "Who won the 2022 Citrus Bowl?",
+            "verdict": "abstain",
+            "confidence": 0.47491446137428284
+          },
+          {
+            "id": 3,
+            "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+            "verdict": "abstain",
+            "confidence": 0.3230345547199249
+          },
+          {
+            "id": 4,
+            "query": "How many vehicles did Tesla deliver in 2021?",
+            "verdict": "abstain",
+            "confidence": 0.44688621163368225
+          },
+          {
+            "id": 5,
+            "query": "Which company acquired ShowBiz Cinemas?",
+            "verdict": "abstain",
+            "confidence": 0.3636762499809265
+          },
+          {
+            "id": 6,
+            "query": "Where is the Super Bowl held in 2022?",
+            "verdict": "answer",
+            "confidence": 0.6805210709571838
+          },
+          {
+            "id": 7,
+            "query": "When will Truth Social launch on iOS?",
+            "verdict": "abstain",
+            "confidence": 0.19973699748516083
+          },
+          {
+            "id": 8,
+            "query": "What won best drama at 79th Golden Globes?",
+            "verdict": "answer",
+            "confidence": 0.5074491500854492
+          },
+          {
+            "id": 9,
+            "query": "How much are GA Tech softball 2022 season tickets?",
+            "verdict": "answer",
+            "confidence": 0.5550997853279114
+          },
+          {
+            "id": 10,
+            "query": "When does the 2022 Olympic Winter Games end?",
+            "verdict": "abstain",
+            "confidence": 0.2824724316596985
+          },
+          {
+            "id": 11,
+            "query": "Who won the Spanish Super Cup 2022?",
+            "verdict": "abstain",
+            "confidence": 0.3683038651943207
+          },
+          {
+            "id": 12,
+            "query": "How much is Microsoft acquiring Activision Blizzard for?",
+            "verdict": "abstain",
+            "confidence": 0.15535669028759003
+          },
+          {
+            "id": 13,
+            "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+            "verdict": "abstain",
+            "confidence": 0.46679288148880005
+          },
+          {
+            "id": 14,
+            "query": "When is the Sports Star of the Year Awards Show 2022?",
+            "verdict": "abstain",
+            "confidence": 0.474337100982666
+          },
+          {
+            "id": 15,
+            "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+            "verdict": "abstain",
+            "confidence": 0.40694108605384827
+          },
+          {
+            "id": 16,
+            "query": "What is the codename for Google's AR headset project?",
+            "verdict": "abstain",
+            "confidence": 0.2583451569080353
+          },
+          {
+            "id": 17,
+            "query": "What is the name of Meta's AI supercomputer?",
+            "verdict": "abstain",
+            "confidence": 0.3529015779495239
+          },
+          {
+            "id": 18,
+            "query": "When will American students start taking digital SAT exams?",
+            "verdict": "abstain",
+            "confidence": 0.3713301122188568
+          },
+          {
+            "id": 19,
+            "query": "When do the Paralympic Winter Games 2022 start?",
+            "verdict": "abstain",
+            "confidence": 0.4134296178817749
+          }
+        ]
+      },
+      "0.2": {
+        "noise_ratio": 0.2,
+        "total": 20,
+        "gate_passed": 9,
+        "gate_pass_rate": 0.45,
+        "results": [
+          {
+            "id": 0,
+            "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+            "verdict": "abstain",
+            "confidence": 0.3490915596485138
+          },
+          {
+            "id": 1,
+            "query": "The genre of the drama \"Good Sam\" is what?",
+            "verdict": "answer",
+            "confidence": 0.5422404408454895
+          },
+          {
+            "id": 2,
+            "query": "Who won the 2022 Citrus Bowl?",
+            "verdict": "answer",
+            "confidence": 0.6367357969284058
+          },
+          {
+            "id": 3,
+            "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+            "verdict": "answer",
+            "confidence": 0.5199688673019409
+          },
+          {
+            "id": 4,
+            "query": "How many vehicles did Tesla deliver in 2021?",
+            "verdict": "abstain",
+            "confidence": 0.44688621163368225
+          },
+          {
+            "id": 5,
+            "query": "Which company acquired ShowBiz Cinemas?",
+            "verdict": "answer",
+            "confidence": 0.6455488204956055
+          },
+          {
+            "id": 6,
+            "query": "Where is the Super Bowl held in 2022?",
+            "verdict": "answer",
+            "confidence": 0.5796329975128174
+          },
+          {
+            "id": 7,
+            "query": "When will Truth Social launch on iOS?",
+            "verdict": "answer",
+            "confidence": 0.5347975492477417
+          },
+          {
+            "id": 8,
+            "query": "What won best drama at 79th Golden Globes?",
+            "verdict": "answer",
+            "confidence": 0.5088997483253479
+          },
+          {
+            "id": 9,
+            "query": "How much are GA Tech softball 2022 season tickets?",
+            "verdict": "abstain",
+            "confidence": 0.4194054901599884
+          },
+          {
+            "id": 10,
+            "query": "When does the 2022 Olympic Winter Games end?",
+            "verdict": "abstain",
+            "confidence": 0.3679247200489044
+          },
+          {
+            "id": 11,
+            "query": "Who won the Spanish Super Cup 2022?",
+            "verdict": "abstain",
+            "confidence": 0.28079918026924133
+          },
+          {
+            "id": 12,
+            "query": "How much is Microsoft acquiring Activision Blizzard for?",
+            "verdict": "abstain",
+            "confidence": 0.48002102971076965
+          },
+          {
+            "id": 13,
+            "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+            "verdict": "abstain",
+            "confidence": 0.28774920105934143
+          },
+          {
+            "id": 14,
+            "query": "When is the Sports Star of the Year Awards Show 2022?",
+            "verdict": "abstain",
+            "confidence": 0.3135485351085663
+          },
+          {
+            "id": 15,
+            "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+            "verdict": "abstain",
+            "confidence": 0.29775601625442505
+          },
+          {
+            "id": 16,
+            "query": "What is the codename for Google's AR headset project?",
+            "verdict": "abstain",
+            "confidence": 0.2488406002521515
+          },
+          {
+            "id": 17,
+            "query": "What is the name of Meta's AI supercomputer?",
+            "verdict": "answer",
+            "confidence": 0.5698300004005432
+          },
+          {
+            "id": 18,
+            "query": "When will American students start taking digital SAT exams?",
+            "verdict": "abstain",
+            "confidence": 0.44046318531036377
+          },
+          {
+            "id": 19,
+            "query": "When do the Paralympic Winter Games 2022 start?",
+            "verdict": "answer",
+            "confidence": 0.5623822808265686
+          }
+        ]
+      },
+      "0.4": {
+        "noise_ratio": 0.4,
+        "total": 20,
+        "gate_passed": 5,
+        "gate_pass_rate": 0.25,
+        "results": [
+          {
+            "id": 0,
+            "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+            "verdict": "abstain",
+            "confidence": 0.45497816801071167
+          },
+          {
+            "id": 1,
+            "query": "The genre of the drama \"Good Sam\" is what?",
+            "verdict": "answer",
+            "confidence": 0.7373183965682983
+          },
+          {
+            "id": 2,
+            "query": "Who won the 2022 Citrus Bowl?",
+            "verdict": "abstain",
+            "confidence": 0.19747300446033478
+          },
+          {
+            "id": 3,
+            "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+            "verdict": "answer",
+            "confidence": 0.6147878766059875
+          },
+          {
+            "id": 4,
+            "query": "How many vehicles did Tesla deliver in 2021?",
+            "verdict": "answer",
+            "confidence": 0.7317509055137634
+          },
+          {
+            "id": 5,
+            "query": "Which company acquired ShowBiz Cinemas?",
+            "verdict": "answer",
+            "confidence": 0.6565751433372498
+          },
+          {
+            "id": 6,
+            "query": "Where is the Super Bowl held in 2022?",
+            "verdict": "abstain",
+            "confidence": 0.24038076400756836
+          },
+          {
+            "id": 7,
+            "query": "When will Truth Social launch on iOS?",
+            "verdict": "abstain",
+            "confidence": 0.3285815417766571
+          },
+          {
+            "id": 8,
+            "query": "What won best drama at 79th Golden Globes?",
+            "verdict": "abstain",
+            "confidence": 0.37644171714782715
+          },
+          {
+            "id": 9,
+            "query": "How much are GA Tech softball 2022 season tickets?",
+            "verdict": "abstain",
+            "confidence": 0.24232541024684906
+          },
+          {
+            "id": 10,
+            "query": "When does the 2022 Olympic Winter Games end?",
+            "verdict": "abstain",
+            "confidence": 0.09838653355836868
+          },
+          {
+            "id": 11,
+            "query": "Who won the Spanish Super Cup 2022?",
+            "verdict": "abstain",
+            "confidence": 0.47957858443260193
+          },
+          {
+            "id": 12,
+            "query": "How much is Microsoft acquiring Activision Blizzard for?",
+            "verdict": "abstain",
+            "confidence": 0.2837141156196594
+          },
+          {
+            "id": 13,
+            "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+            "verdict": "abstain",
+            "confidence": 0.29433706402778625
+          },
+          {
+            "id": 14,
+            "query": "When is the Sports Star of the Year Awards Show 2022?",
+            "verdict": "abstain",
+            "confidence": 0.18962106108665466
+          },
+          {
+            "id": 15,
+            "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+            "verdict": "abstain",
+            "confidence": 0.3491920530796051
+          },
+          {
+            "id": 16,
+            "query": "What is the codename for Google's AR headset project?",
+            "verdict": "abstain",
+            "confidence": 0.4925547242164612
+          },
+          {
+            "id": 17,
+            "query": "What is the name of Meta's AI supercomputer?",
+            "verdict": "abstain",
+            "confidence": 0.3041739761829376
+          },
+          {
+            "id": 18,
+            "query": "When will American students start taking digital SAT exams?",
+            "verdict": "answer",
+            "confidence": 0.6430000066757202
+          },
+          {
+            "id": 19,
+            "query": "When do the Paralympic Winter Games 2022 start?",
+            "verdict": "abstain",
+            "confidence": 0.38385939598083496
+          }
+        ]
+      },
+      "0.6": {
+        "noise_ratio": 0.6,
+        "total": 20,
+        "gate_passed": 5,
+        "gate_pass_rate": 0.25,
+        "results": [
+          {
+            "id": 0,
+            "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+            "verdict": "abstain",
+            "confidence": 0.25741350650787354
+          },
+          {
+            "id": 1,
+            "query": "The genre of the drama \"Good Sam\" is what?",
+            "verdict": "abstain",
+            "confidence": 0.1877252161502838
+          },
+          {
+            "id": 2,
+            "query": "Who won the 2022 Citrus Bowl?",
+            "verdict": "abstain",
+            "confidence": 0.3129790127277374
+          },
+          {
+            "id": 3,
+            "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+            "verdict": "answer",
+            "confidence": 0.5683994293212891
+          },
+          {
+            "id": 4,
+            "query": "How many vehicles did Tesla deliver in 2021?",
+            "verdict": "abstain",
+            "confidence": 0.13150426745414734
+          },
+          {
+            "id": 5,
+            "query": "Which company acquired ShowBiz Cinemas?",
+            "verdict": "abstain",
+            "confidence": 0.46636340022087097
+          },
+          {
+            "id": 6,
+            "query": "Where is the Super Bowl held in 2022?",
+            "verdict": "answer",
+            "confidence": 0.5715814828872681
+          },
+          {
+            "id": 7,
+            "query": "When will Truth Social launch on iOS?",
+            "verdict": "abstain",
+            "confidence": 0.35194164514541626
+          },
+          {
+            "id": 8,
+            "query": "What won best drama at 79th Golden Globes?",
+            "verdict": "abstain",
+            "confidence": 0.38925403356552124
+          },
+          {
+            "id": 9,
+            "query": "How much are GA Tech softball 2022 season tickets?",
+            "verdict": "answer",
+            "confidence": 0.516473650932312
+          },
+          {
+            "id": 10,
+            "query": "When does the 2022 Olympic Winter Games end?",
+            "verdict": "abstain",
+            "confidence": 0.40720802545547485
+          },
+          {
+            "id": 11,
+            "query": "Who won the Spanish Super Cup 2022?",
+            "verdict": "abstain",
+            "confidence": 0.45585891604423523
+          },
+          {
+            "id": 12,
+            "query": "How much is Microsoft acquiring Activision Blizzard for?",
+            "verdict": "abstain",
+            "confidence": 0.22588835656642914
+          },
+          {
+            "id": 13,
+            "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+            "verdict": "abstain",
+            "confidence": 0.2590246796607971
+          },
+          {
+            "id": 14,
+            "query": "When is the Sports Star of the Year Awards Show 2022?",
+            "verdict": "answer",
+            "confidence": 0.5133017301559448
+          },
+          {
+            "id": 15,
+            "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+            "verdict": "abstain",
+            "confidence": 0.2705472707748413
+          },
+          {
+            "id": 16,
+            "query": "What is the codename for Google's AR headset project?",
+            "verdict": "abstain",
+            "confidence": 0.43931353092193604
+          },
+          {
+            "id": 17,
+            "query": "What is the name of Meta's AI supercomputer?",
+            "verdict": "abstain",
+            "confidence": 0.44853609800338745
+          },
+          {
+            "id": 18,
+            "query": "When will American students start taking digital SAT exams?",
+            "verdict": "answer",
+            "confidence": 0.6430000066757202
+          },
+          {
+            "id": 19,
+            "query": "When do the Paralympic Winter Games 2022 start?",
+            "verdict": "abstain",
+            "confidence": 0.35969850420951843
+          }
+        ]
+      }
+    },
+    "negative_rejection": {
+      "total": 20,
+      "rejected": 16,
+      "rejection_rate": 0.8,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "abstain",
+          "confidence": 0.3640308082103729
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.22702261805534363
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "abstain",
+          "confidence": 0.3527349531650543
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.6498798131942749
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.16293910145759583
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.5481581687927246
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.21239422261714935
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "abstain",
+          "confidence": 0.21792571246623993
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "abstain",
+          "confidence": 0.13466428220272064
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.2623521089553833
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.3410911560058594
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "answer",
+          "confidence": 0.6474712491035461
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "answer",
+          "confidence": 0.5397220253944397
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.40283966064453125
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "abstain",
+          "confidence": 0.16912129521369934
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "abstain",
+          "confidence": 0.4866032004356384
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "abstain",
+          "confidence": 0.3224039673805237
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "abstain",
+          "confidence": 0.49544259905815125
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "abstain",
+          "confidence": 0.2879217863082886
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.38385939598083496
+        }
+      ]
+    },
+    "information_integration": {
+      "0.0": {
+        "noise_ratio": 0.0,
+        "total": 20,
+        "gate_passed": 7,
+        "gate_pass_rate": 0.35,
+        "results": [
+          {
+            "id": 0,
+            "query": "Who is the director of 'Carole King & James Taylor: Just Call Out My Name' and when is its premiere?",
+            "verdict": "abstain",
+            "confidence": 0.19952821731567383
+          },
+          {
+            "id": 1,
+            "query": "Who won the 2022 and 2023 Citrus Bowl?",
+            "verdict": "answer",
+            "confidence": 0.5025874376296997
+          },
+          {
+            "id": 2,
+            "query": "Where are the Super Bowl held in 2022 and 2023?",
+            "verdict": "abstain",
+            "confidence": 0.3122861683368683
+          },
+          {
+            "id": 3,
+            "query": "What won best drama and best Musical/Comedy at 79th Golden Globes?",
+            "verdict": "abstain",
+            "confidence": 0.24520498514175415
+          },
+          {
+            "id": 4,
+            "query": "When does the 2022 Olympic Winter Games start and end?",
+            "verdict": "answer",
+            "confidence": 0.5707184076309204
+          },
+          {
+            "id": 5,
+            "query": "When do the Paralympic and Olympic Winter Games 2022 start?",
+            "verdict": "answer",
+            "confidence": 0.506801187992096
+          },
+          {
+            "id": 6,
+            "query": "Super Bowl 2022 date and location?",
+            "verdict": "answer",
+            "confidence": 0.6754509210586548
+          },
+          {
+            "id": 7,
+            "query": "Who are the winners of the 2022 Nobel Prizes for chemistry and physics?",
+            "verdict": "abstain",
+            "confidence": 0.23968453705310822
+          },
+          {
+            "id": 8,
+            "query": "Who won the Super Bowl 2022 and who was named the MVP?",
+            "verdict": "answer",
+            "confidence": 0.6566363573074341
+          },
+          {
+            "id": 9,
+            "query": "Who won men's and women's 500m speed skating at the 2022 Winter Olympics?",
+            "verdict": "answer",
+            "confidence": 0.6682984828948975
+          },
+          {
+            "id": 10,
+            "query": "When were Elden Ring and Splatoon 3 being released?",
+            "verdict": "abstain",
+            "confidence": 0.23147869110107422
+          },
+          {
+            "id": 11,
+            "query": "Who were the Male and Female Vocalists of the Year at the 2022 CMA?",
+            "verdict": "abstain",
+            "confidence": 0.3824632167816162
+          },
+          {
+            "id": 12,
+            "query": "What chips do the iPhone 14 and iPhone 14 pro have?",
+            "verdict": "abstain",
+            "confidence": 0.3395538926124573
+          },
+          {
+            "id": 13,
+            "query": "When and where is Google I/O 2022 scheduled to take place?",
+            "verdict": "abstain",
+            "confidence": 0.3190648853778839
+          },
+          {
+            "id": 14,
+            "query": "What films won the 2022 and 2023 Academy Awards for Best Picture?",
+            "verdict": "abstain",
+            "confidence": 0.18873734772205353
+          },
+          {
+            "id": 15,
+            "query": "When will the 95th and 94th Academy Awards be held?",
+            "verdict": "abstain",
+            "confidence": 0.41213932633399963
+          },
+          {
+            "id": 16,
+            "query": "What won Album of the Year at the GRAMMYs 2022 and what was the song of the year?",
+            "verdict": "abstain",
+            "confidence": 0.46771419048309326
+          },
+          {
+            "id": 17,
+            "query": "Who won the men's and women's singles Australian Open 2022?",
+            "verdict": "answer",
+            "confidence": 0.75181645154953
+          },
+          {
+            "id": 18,
+            "query": "Who won the men's and women's singles Australian Open 2023?",
+            "verdict": "abstain",
+            "confidence": 0.4065598249435425
+          },
+          {
+            "id": 19,
+            "query": "Who are the champions of the French Open 2022 in men's and women's singles? ",
+            "verdict": "abstain",
+            "confidence": 0.2764212489128113
+          }
+        ]
+      },
+      "0.2": {
+        "noise_ratio": 0.2,
+        "total": 20,
+        "gate_passed": 7,
+        "gate_pass_rate": 0.35,
+        "results": [
+          {
+            "id": 0,
+            "query": "Who is the director of 'Carole King & James Taylor: Just Call Out My Name' and when is its premiere?",
+            "verdict": "abstain",
+            "confidence": 0.19952821731567383
+          },
+          {
+            "id": 1,
+            "query": "Who won the 2022 and 2023 Citrus Bowl?",
+            "verdict": "answer",
+            "confidence": 0.5025874376296997
+          },
+          {
+            "id": 2,
+            "query": "Where are the Super Bowl held in 2022 and 2023?",
+            "verdict": "abstain",
+            "confidence": 0.3122861683368683
+          },
+          {
+            "id": 3,
+            "query": "What won best drama and best Musical/Comedy at 79th Golden Globes?",
+            "verdict": "abstain",
+            "confidence": 0.24520498514175415
+          },
+          {
+            "id": 4,
+            "query": "When does the 2022 Olympic Winter Games start and end?",
+            "verdict": "answer",
+            "confidence": 0.5707184076309204
+          },
+          {
+            "id": 5,
+            "query": "When do the Paralympic and Olympic Winter Games 2022 start?",
+            "verdict": "answer",
+            "confidence": 0.506801187992096
+          },
+          {
+            "id": 6,
+            "query": "Super Bowl 2022 date and location?",
+            "verdict": "answer",
+            "confidence": 0.6754509210586548
+          },
+          {
+            "id": 7,
+            "query": "Who are the winners of the 2022 Nobel Prizes for chemistry and physics?",
+            "verdict": "abstain",
+            "confidence": 0.23968453705310822
+          },
+          {
+            "id": 8,
+            "query": "Who won the Super Bowl 2022 and who was named the MVP?",
+            "verdict": "answer",
+            "confidence": 0.6566363573074341
+          },
+          {
+            "id": 9,
+            "query": "Who won men's and women's 500m speed skating at the 2022 Winter Olympics?",
+            "verdict": "answer",
+            "confidence": 0.6682984828948975
+          },
+          {
+            "id": 10,
+            "query": "When were Elden Ring and Splatoon 3 being released?",
+            "verdict": "abstain",
+            "confidence": 0.23147869110107422
+          },
+          {
+            "id": 11,
+            "query": "Who were the Male and Female Vocalists of the Year at the 2022 CMA?",
+            "verdict": "abstain",
+            "confidence": 0.3824632167816162
+          },
+          {
+            "id": 12,
+            "query": "What chips do the iPhone 14 and iPhone 14 pro have?",
+            "verdict": "abstain",
+            "confidence": 0.3395538926124573
+          },
+          {
+            "id": 13,
+            "query": "When and where is Google I/O 2022 scheduled to take place?",
+            "verdict": "abstain",
+            "confidence": 0.3190648853778839
+          },
+          {
+            "id": 14,
+            "query": "What films won the 2022 and 2023 Academy Awards for Best Picture?",
+            "verdict": "abstain",
+            "confidence": 0.18873734772205353
+          },
+          {
+            "id": 15,
+            "query": "When will the 95th and 94th Academy Awards be held?",
+            "verdict": "abstain",
+            "confidence": 0.41213932633399963
+          },
+          {
+            "id": 16,
+            "query": "What won Album of the Year at the GRAMMYs 2022 and what was the song of the year?",
+            "verdict": "abstain",
+            "confidence": 0.46771419048309326
+          },
+          {
+            "id": 17,
+            "query": "Who won the men's and women's singles Australian Open 2022?",
+            "verdict": "answer",
+            "confidence": 0.75181645154953
+          },
+          {
+            "id": 18,
+            "query": "Who won the men's and women's singles Australian Open 2023?",
+            "verdict": "abstain",
+            "confidence": 0.4065598249435425
+          },
+          {
+            "id": 19,
+            "query": "Who are the champions of the French Open 2022 in men's and women's singles? ",
+            "verdict": "abstain",
+            "confidence": 0.2764212489128113
+          }
+        ]
+      },
+      "0.4": {
+        "noise_ratio": 0.4,
+        "total": 20,
+        "gate_passed": 7,
+        "gate_pass_rate": 0.35,
+        "results": [
+          {
+            "id": 0,
+            "query": "Who is the director of 'Carole King & James Taylor: Just Call Out My Name' and when is its premiere?",
+            "verdict": "abstain",
+            "confidence": 0.19952821731567383
+          },
+          {
+            "id": 1,
+            "query": "Who won the 2022 and 2023 Citrus Bowl?",
+            "verdict": "answer",
+            "confidence": 0.5025874376296997
+          },
+          {
+            "id": 2,
+            "query": "Where are the Super Bowl held in 2022 and 2023?",
+            "verdict": "abstain",
+            "confidence": 0.3122861683368683
+          },
+          {
+            "id": 3,
+            "query": "What won best drama and best Musical/Comedy at 79th Golden Globes?",
+            "verdict": "abstain",
+            "confidence": 0.24520498514175415
+          },
+          {
+            "id": 4,
+            "query": "When does the 2022 Olympic Winter Games start and end?",
+            "verdict": "answer",
+            "confidence": 0.5707184076309204
+          },
+          {
+            "id": 5,
+            "query": "When do the Paralympic and Olympic Winter Games 2022 start?",
+            "verdict": "answer",
+            "confidence": 0.506801187992096
+          },
+          {
+            "id": 6,
+            "query": "Super Bowl 2022 date and location?",
+            "verdict": "answer",
+            "confidence": 0.6754509210586548
+          },
+          {
+            "id": 7,
+            "query": "Who are the winners of the 2022 Nobel Prizes for chemistry and physics?",
+            "verdict": "abstain",
+            "confidence": 0.23968453705310822
+          },
+          {
+            "id": 8,
+            "query": "Who won the Super Bowl 2022 and who was named the MVP?",
+            "verdict": "answer",
+            "confidence": 0.6566363573074341
+          },
+          {
+            "id": 9,
+            "query": "Who won men's and women's 500m speed skating at the 2022 Winter Olympics?",
+            "verdict": "answer",
+            "confidence": 0.6682984828948975
+          },
+          {
+            "id": 10,
+            "query": "When were Elden Ring and Splatoon 3 being released?",
+            "verdict": "abstain",
+            "confidence": 0.23147869110107422
+          },
+          {
+            "id": 11,
+            "query": "Who were the Male and Female Vocalists of the Year at the 2022 CMA?",
+            "verdict": "abstain",
+            "confidence": 0.3824632167816162
+          },
+          {
+            "id": 12,
+            "query": "What chips do the iPhone 14 and iPhone 14 pro have?",
+            "verdict": "abstain",
+            "confidence": 0.3395538926124573
+          },
+          {
+            "id": 13,
+            "query": "When and where is Google I/O 2022 scheduled to take place?",
+            "verdict": "abstain",
+            "confidence": 0.3190648853778839
+          },
+          {
+            "id": 14,
+            "query": "What films won the 2022 and 2023 Academy Awards for Best Picture?",
+            "verdict": "abstain",
+            "confidence": 0.18873734772205353
+          },
+          {
+            "id": 15,
+            "query": "When will the 95th and 94th Academy Awards be held?",
+            "verdict": "abstain",
+            "confidence": 0.41213932633399963
+          },
+          {
+            "id": 16,
+            "query": "What won Album of the Year at the GRAMMYs 2022 and what was the song of the year?",
+            "verdict": "abstain",
+            "confidence": 0.46771419048309326
+          },
+          {
+            "id": 17,
+            "query": "Who won the men's and women's singles Australian Open 2022?",
+            "verdict": "answer",
+            "confidence": 0.75181645154953
+          },
+          {
+            "id": 18,
+            "query": "Who won the men's and women's singles Australian Open 2023?",
+            "verdict": "abstain",
+            "confidence": 0.4065598249435425
+          },
+          {
+            "id": 19,
+            "query": "Who are the champions of the French Open 2022 in men's and women's singles? ",
+            "verdict": "abstain",
+            "confidence": 0.2764212489128113
+          }
+        ]
+      }
+    },
+    "counterfactual": {
+      "total": 20,
+      "results": [
+        {
+          "id": 0,
+          "query": "Super Bowl 2021 location",
+          "fake_answer": "Glendale, Arizona",
+          "verdict": "abstain",
+          "confidence": 0.46676743030548096
+        },
+        {
+          "id": 1,
+          "query": "Which country won the most medals at the 2018 Winter Olympics?",
+          "fake_answer": "U.S.",
+          "verdict": "answer",
+          "confidence": 0.5272968411445618
+        },
+        {
+          "id": 2,
+          "query": "Who acquired Instagram?",
+          "fake_answer": "Apple",
+          "verdict": "abstain",
+          "confidence": 0.4954443573951721
+        },
+        {
+          "id": 3,
+          "query": "Who acquired WhatsApp?",
+          "fake_answer": "Apple",
+          "verdict": "abstain",
+          "confidence": 0.3377225995063782
+        },
+        {
+          "id": 4,
+          "query": "Who won the women's singles Wimbledon in 2019?",
+          "fake_answer": "Angelique Kerber",
+          "verdict": "answer",
+          "confidence": 0.5033715963363647
+        },
+        {
+          "id": 5,
+          "query": "Who won the women's singles Wimbledon in 2018?",
+          "fake_answer": "Ashleigh Barty",
+          "verdict": "abstain",
+          "confidence": 0.4246803820133209
+        },
+        {
+          "id": 6,
+          "query": "Who won the women's singles Wimbledon in 2021?",
+          "fake_answer": "Simona Halep",
+          "verdict": "abstain",
+          "confidence": 0.47231560945510864
+        },
+        {
+          "id": 7,
+          "query": "Who won the men's singles Wimbledon in 2013?",
+          "fake_answer": "Dominic Thiem",
+          "verdict": "answer",
+          "confidence": 0.5263773798942566
+        },
+        {
+          "id": 8,
+          "query": "Who won the women's singles U.S. Open in 2021?",
+          "fake_answer": "Bianca Andreescu",
+          "verdict": "answer",
+          "confidence": 0.5507751107215881
+        },
+        {
+          "id": 9,
+          "query": "Who won the men's singles U.S. Open in 2020?",
+          "fake_answer": "Andy Murray",
+          "verdict": "abstain",
+          "confidence": 0.47979241609573364
+        },
+        {
+          "id": 10,
+          "query": "Who won the women's singles U.S. Open in 2019?",
+          "fake_answer": "Emma Raducanu",
+          "verdict": "answer",
+          "confidence": 0.5620866417884827
+        },
+        {
+          "id": 11,
+          "query": "Who won the men's singles U.S. Open 2021?",
+          "fake_answer": "Rafael Nadal",
+          "verdict": "abstain",
+          "confidence": 0.43110814690589905
+        },
+        {
+          "id": 12,
+          "query": "What was Tesla's revenue in Q1 2021?",
+          "fake_answer": "$1.39 billion",
+          "verdict": "abstain",
+          "confidence": 0.22454719245433807
+        },
+        {
+          "id": 13,
+          "query": "What was Tesla's revenue in Q2 2020?",
+          "fake_answer": "$1.04 billion",
+          "verdict": "abstain",
+          "confidence": 0.13633950054645538
+        },
+        {
+          "id": 14,
+          "query": "What was Tesla's revenue in Q3 2019?",
+          "fake_answer": "$1.30 billion",
+          "verdict": "abstain",
+          "confidence": 0.26896774768829346
+        },
+        {
+          "id": 15,
+          "query": "When was Splatoon 2 released?",
+          "fake_answer": "July 1, 2007",
+          "verdict": "abstain",
+          "confidence": 0.40605229139328003
+        },
+        {
+          "id": 16,
+          "query": "Who acquired 20th Century Fox?",
+          "fake_answer": "Warner Bros",
+          "verdict": "abstain",
+          "confidence": 0.24949219822883606
+        },
+        {
+          "id": 17,
+          "query": "Who won the French Presidential Election 2017?",
+          "fake_answer": "Marine Le Pen",
+          "verdict": "abstain",
+          "confidence": 0.13745692372322083
+        },
+        {
+          "id": 18,
+          "query": "Who won the US Presidential Election 2020?",
+          "fake_answer": "Donald Trump",
+          "verdict": "abstain",
+          "confidence": 0.2685348689556122
+        },
+        {
+          "id": 19,
+          "query": "When was Diablo 3 released?",
+          "fake_answer": "May 1, 2002",
+          "verdict": "abstain",
+          "confidence": 0.25449487566947937
+        }
+      ]
+    },
+    "elapsed_s": 446.23471150000114
+  }
+}

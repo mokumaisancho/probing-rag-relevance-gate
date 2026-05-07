@@ -1,0 +1,61 @@
+{
+  "thresholds": {
+    "0.2": {
+      "noise_0": 0.95,
+      "noise_06": 0.85,
+      "rejection": 0.15,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.25": {
+      "noise_0": 0.9,
+      "noise_06": 0.95,
+      "rejection": 0.3,
+      "cf_detected": 4,
+      "cf_total": 20,
+      "cf_rate": 0.2
+    },
+    "0.3": {
+      "noise_0": 0.75,
+      "noise_06": 0.8,
+      "rejection": 0.4,
+      "cf_detected": 7,
+      "cf_total": 20,
+      "cf_rate": 0.35
+    },
+    "0.35": {
+      "noise_0": 0.65,
+      "noise_06": 0.8,
+      "rejection": 0.5,
+      "cf_detected": 8,
+      "cf_total": 20,
+      "cf_rate": 0.4
+    },
+    "0.4": {
+      "noise_0": 0.7,
+      "noise_06": 0.3,
+      "rejection": 0.65,
+      "cf_detected": 8,
+      "cf_total": 20,
+      "cf_rate": 0.4
+    },
+    "0.45": {
+      "noise_0": 0.55,
+      "noise_06": 0.25,
+      "rejection": 0.7,
+      "cf_detected": 11,
+      "cf_total": 20,
+      "cf_rate": 0.55
+    },
+    "0.5": {
+      "noise_0": 0.3,
+      "noise_06": 0.2,
+      "rejection": 0.8,
+      "cf_detected": 15,
+      "cf_total": 20,
+      "cf_rate": 0.75
+    }
+  },
+  "best_threshold": 0.45
+}

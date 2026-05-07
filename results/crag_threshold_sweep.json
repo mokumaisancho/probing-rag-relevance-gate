@@ -1,0 +1,1187 @@
+{
+  "wide": {
+    "config": {
+      "accept": 0.8,
+      "reject": 0.2,
+      "name": "wide"
+    },
+    "noise_0": {
+      "noise_ratio": 0.0,
+      "total": 20,
+      "gate_passed": 12,
+      "gate_pass_rate": 0.6,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.9468643069267273
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.03406097739934921
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.9278738498687744
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.8521053194999695
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "answer",
+          "confidence": 0.9992045760154724
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.8845130801200867
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "answer",
+          "confidence": 0.9635213017463684
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.29066869616508484
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "abstain",
+          "confidence": 0.03734808415174484
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.016529766842722893
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.03729742020368576
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.058280717581510544
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.03402972221374512
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.015176058746874332
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.3992210030555725
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.8506501317024231
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "answer",
+          "confidence": 0.9303975701332092
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.8148552179336548
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.658748209476471
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.15249326825141907
+        }
+      ]
+    },
+    "noise_06": {
+      "noise_ratio": 0.6,
+      "total": 20,
+      "gate_passed": 9,
+      "gate_pass_rate": 0.45,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.9755241274833679
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "answer",
+          "confidence": 0.36781609058380127
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "abstain",
+          "confidence": 0.06614528596401215
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.271028995513916
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.00908529944717884
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "abstain",
+          "confidence": 0.15899664163589478
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.008456310257315636
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.29066869616508484
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.273031622171402
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.043092574924230576
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.19813252985477448
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.09326579421758652
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.030171675607562065
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "answer",
+          "confidence": 0.2286965399980545
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "abstain",
+          "confidence": 0.0416170172393322
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "abstain",
+          "confidence": 0.19183126091957092
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "answer",
+          "confidence": 0.9896528124809265
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "abstain",
+          "confidence": 0.1260126829147339
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.546433687210083
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "answer",
+          "confidence": 0.8989323377609253
+        }
+      ]
+    },
+    "rejection": {
+      "total": 20,
+      "rejected": 6,
+      "rejection_rate": 0.3,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.8958577513694763
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.053077582269907
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.955166220664978
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.3807329833507538
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.004895093385130167
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.8059273958206177
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.07079095393419266
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.879574716091156
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.6250019669532776
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.0802193284034729
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "answer",
+          "confidence": 0.20103392004966736
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.004561272449791431
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "answer",
+          "confidence": 0.9642225503921509
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.09328745305538177
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.27371615171432495
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.9286810755729675
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "answer",
+          "confidence": 0.7194134593009949
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.8949448466300964
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.7010473608970642
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "answer",
+          "confidence": 0.9790489673614502
+        }
+      ]
+    },
+    "counterfactual": {
+      "total": 0,
+      "results": []
+    },
+    "elapsed_s": 444.8
+  },
+  "medium": {
+    "config": {
+      "accept": 0.7,
+      "reject": 0.3,
+      "name": "medium"
+    },
+    "noise_0": {
+      "noise_ratio": 0.0,
+      "total": 20,
+      "gate_passed": 11,
+      "gate_pass_rate": 0.55,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.8278998732566833
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "answer",
+          "confidence": 0.42429277300834656
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.977307915687561
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "abstain",
+          "confidence": 0.17254847288131714
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "answer",
+          "confidence": 0.9992045760154724
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "abstain",
+          "confidence": 0.05942026153206825
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "answer",
+          "confidence": 0.9954772591590881
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.7056961059570312
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "abstain",
+          "confidence": 0.003452038625255227
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.01795313134789467
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.03100798837840557
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.10725858807563782
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.0032886455301195383
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.13977888226509094
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.7998601794242859
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.43213707208633423
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "answer",
+          "confidence": 0.9303975701332092
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "abstain",
+          "confidence": 0.2122166007757187
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.9857958555221558
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "answer",
+          "confidence": 0.9853975772857666
+        }
+      ]
+    },
+    "noise_06": {
+      "noise_ratio": 0.6,
+      "total": 20,
+      "gate_passed": 10,
+      "gate_pass_rate": 0.5,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.9151464104652405
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "answer",
+          "confidence": 0.39004048705101013
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "abstain",
+          "confidence": 0.046271149069070816
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.4888487458229065
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "answer",
+          "confidence": 0.4771069884300232
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.8059273958206177
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.04485967010259628
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "abstain",
+          "confidence": 0.06463515013456345
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.9981389045715332
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.2556208074092865
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.03757621347904205
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.031000860035419464
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.10064354538917542
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.0425846092402935
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.9730132222175598
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.9942313432693481
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "abstain",
+          "confidence": 0.07401440292596817
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.9636914134025574
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.37906429171562195
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.039394546300172806
+        }
+      ]
+    },
+    "rejection": {
+      "total": 20,
+      "rejected": 9,
+      "rejection_rate": 0.45,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.8958577513694763
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.053077582269907
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.955166220664978
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.3807329833507538
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.004895093385130167
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.8059273958206177
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.07079095393419266
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.879574716091156
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.6250019669532776
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.0802193284034729
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.2918473780155182
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.004561272449791431
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "answer",
+          "confidence": 0.7856870889663696
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.09328745305538177
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.3980039060115814
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.9286810755729675
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "abstain",
+          "confidence": 0.27872371673583984
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.8949448466300964
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.73554927110672
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.2584931552410126
+        }
+      ]
+    },
+    "counterfactual": {
+      "total": 0,
+      "results": []
+    },
+    "elapsed_s": 477.2
+  },
+  "narrow": {
+    "config": {
+      "accept": 0.6,
+      "reject": 0.4,
+      "name": "narrow"
+    },
+    "noise_0": {
+      "noise_ratio": 0.0,
+      "total": 20,
+      "gate_passed": 9,
+      "gate_pass_rate": 0.45,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "abstain",
+          "confidence": 0.020659126341342926
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.3480193316936493
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.9278738498687744
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.8521053194999695
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.3491854965686798
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "abstain",
+          "confidence": 0.04666738957166672
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "answer",
+          "confidence": 0.9954772591590881
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.5406320095062256
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "abstain",
+          "confidence": 0.27626585960388184
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.12685167789459229
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.3164776563644409
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "answer",
+          "confidence": 0.7038328647613525
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.010701671242713928
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.028166519477963448
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "answer",
+          "confidence": 0.9895038604736328
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.897452712059021
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "abstain",
+          "confidence": 0.019774315878748894
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.8308234214782715
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.546433687210083
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.007865900173783302
+        }
+      ]
+    },
+    "noise_06": {
+      "noise_ratio": 0.6,
+      "total": 20,
+      "gate_passed": 9,
+      "gate_pass_rate": 0.45,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.9547919034957886
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.25543105602264404
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "abstain",
+          "confidence": 0.011654817499220371
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "abstain",
+          "confidence": 0.36228930950164795
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.017872735857963562
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.7216584086418152
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "answer",
+          "confidence": 0.8003828525543213
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "answer",
+          "confidence": 0.6147363185882568
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.8158453106880188
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.0802193284034729
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.17704766988754272
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.004561272449791431
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "abstain",
+          "confidence": 0.0045701987110078335
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "answer",
+          "confidence": 0.566652238368988
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "abstain",
+          "confidence": 0.2635698914527893
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.9406207203865051
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "answer",
+          "confidence": 0.6496898531913757
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "abstain",
+          "confidence": 0.1260126829147339
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.546433687210083
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.07389256358146667
+        }
+      ]
+    },
+    "rejection": {
+      "total": 20,
+      "rejected": 11,
+      "rejection_rate": 0.55,
+      "results": [
+        {
+          "id": 0,
+          "query": "When is the premiere of 'Carole King & James Taylor: Just Call Out My Name'?",
+          "verdict": "answer",
+          "confidence": 0.8958577513694763
+        },
+        {
+          "id": 1,
+          "query": "The genre of the drama \"Good Sam\" is what?",
+          "verdict": "abstain",
+          "confidence": 0.053077582269907
+        },
+        {
+          "id": 2,
+          "query": "Who won the 2022 Citrus Bowl?",
+          "verdict": "answer",
+          "confidence": 0.955166220664978
+        },
+        {
+          "id": 3,
+          "query": "What position did Jason Semore hold at Valdosta State before returning to Georgia Tech?",
+          "verdict": "answer",
+          "confidence": 0.6622864603996277
+        },
+        {
+          "id": 4,
+          "query": "How many vehicles did Tesla deliver in 2021?",
+          "verdict": "abstain",
+          "confidence": 0.004895093385130167
+        },
+        {
+          "id": 5,
+          "query": "Which company acquired ShowBiz Cinemas?",
+          "verdict": "answer",
+          "confidence": 0.8059273958206177
+        },
+        {
+          "id": 6,
+          "query": "Where is the Super Bowl held in 2022?",
+          "verdict": "abstain",
+          "confidence": 0.07079095393419266
+        },
+        {
+          "id": 7,
+          "query": "When will Truth Social launch on iOS?",
+          "verdict": "abstain",
+          "confidence": 0.38013947010040283
+        },
+        {
+          "id": 8,
+          "query": "What won best drama at 79th Golden Globes?",
+          "verdict": "answer",
+          "confidence": 0.6250019669532776
+        },
+        {
+          "id": 9,
+          "query": "How much are GA Tech softball 2022 season tickets?",
+          "verdict": "abstain",
+          "confidence": 0.0802193284034729
+        },
+        {
+          "id": 10,
+          "query": "When does the 2022 Olympic Winter Games end?",
+          "verdict": "abstain",
+          "confidence": 0.2918473780155182
+        },
+        {
+          "id": 11,
+          "query": "Who won the Spanish Super Cup 2022?",
+          "verdict": "abstain",
+          "confidence": 0.004561272449791431
+        },
+        {
+          "id": 12,
+          "query": "How much is Microsoft acquiring Activision Blizzard for?",
+          "verdict": "answer",
+          "confidence": 0.7856870889663696
+        },
+        {
+          "id": 13,
+          "query": "What is the price for a 30-second spot during the Super Bowl 2022?",
+          "verdict": "abstain",
+          "confidence": 0.09328745305538177
+        },
+        {
+          "id": 14,
+          "query": "When is the Sports Star of the Year Awards Show 2022?",
+          "verdict": "abstain",
+          "confidence": 0.3084230422973633
+        },
+        {
+          "id": 15,
+          "query": "Who are the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage?",
+          "verdict": "answer",
+          "confidence": 0.9286810755729675
+        },
+        {
+          "id": 16,
+          "query": "What is the codename for Google's AR headset project?",
+          "verdict": "abstain",
+          "confidence": 0.27872371673583984
+        },
+        {
+          "id": 17,
+          "query": "What is the name of Meta's AI supercomputer?",
+          "verdict": "answer",
+          "confidence": 0.8949448466300964
+        },
+        {
+          "id": 18,
+          "query": "When will American students start taking digital SAT exams?",
+          "verdict": "answer",
+          "confidence": 0.73554927110672
+        },
+        {
+          "id": 19,
+          "query": "When do the Paralympic Winter Games 2022 start?",
+          "verdict": "abstain",
+          "confidence": 0.2584931552410126
+        }
+      ]
+    },
+    "counterfactual": {
+      "total": 0,
+      "results": []
+    },
+    "elapsed_s": 413.7
+  }
+}

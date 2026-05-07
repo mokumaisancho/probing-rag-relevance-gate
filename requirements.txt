@@ -1,0 +1,6 @@
+torch>=2.0
+transformers>=4.36
+scikit-learn>=1.3
+numpy>=1.24
+llama-cpp-python>=0.2
+pytest>=7.0
