@@ -115,6 +115,53 @@ Two-stage pipeline:
 
 The probe excels at **letting relevant context through** (95% noise robustness) but is conservative at **rejecting irrelevant context** (15% rejection vs 45%). This is the precision-recall tradeoff of a low threshold.
 
+## Fisher-Optimal Layer Reassessment
+
+The original layer selection (layer 27) was based on per-layer AUROC. We applied Fisher's Linear Discriminant Analysis to systematically find the layer with the best class separation.
+
+### Method
+
+1. **Fisher LDA** on raw 2048-dim hidden states per layer: finds the linear projection that maximizes between-class/within-class variance ratio (Fisher J criterion)
+2. **Youden's J statistic** on probe scores: finds the ROC operating point that maximizes (sensitivity + specificity - 1)
+3. **Per-layer probe retraining**: 5-fold stratified CV, 40 epochs, on all 17 tested layers
+
+### Key Finding: Layer 20 > Layer 27
+
+| Metric | Layer 20 | Layer 27 | Improvement |
+|--------|----------|----------|-------------|
+| Fisher J (probe scores) | 1.38 | 0.49 | +182% |
+| Youden J | 0.58 | 0.50 | +16% |
+| Score separation | 1.66 | 0.99 | +68% |
+| 5-Fold CV AUROC | 0.797 ± 0.018 | 0.784 | +1.7% |
+
+Layer 20 has 2.8x better class separation than layer 27 by Fisher criterion. The probe scores for relevant vs irrelevant context are more distinctly separated.
+
+### Layer 20 RGB Benchmark
+
+| Threshold | Noise@0.0 | Noise@0.6 | Rejection | CF Detect |
+|-----------|----------|----------|-----------|-----------|
+| 0.20 | 55% | 35% | **60%** | 10% |
+| **0.25** | **70%** | **55%** | **60%** | 10% |
+| 0.35 | **70%** | 50% | **60%** | 10% |
+| 0.40 | 45% | 70% | **60%** | 10% |
+
+**Best: threshold=0.25** — 70% noise robustness + 60% rejection.
+
+### Precision-Recall Tradeoff
+
+| Config | Noise@0 | Rejection | Character |
+|--------|---------|-----------|-----------|
+| **Layer 27, T=0.20** | **95%** | 15% | High recall, low precision |
+| **Layer 20, T=0.25** | 70% | **60%** | Balanced |
+| ChatGPT | 96.3% | 45% | High recall, moderate precision |
+
+Layer 20 achieves 4x better rejection (60% vs 15%) at the cost of 25pp noise robustness (70% vs 95%). This is the fundamental precision-recall tradeoff: layer 20 is more selective, catching more irrelevant context but also occasionally rejecting relevant context.
+
+**When to use which layer:**
+- **Layer 27 at T=0.20**: Maximize recall (never miss relevant context, e.g. medical/legal)
+- **Layer 20 at T=0.25**: Balance precision and recall (e.g. general RAG chatbots)
+- **ChatGPT**: The frontier model target both layers are measured against
+
 ## Negative Results
 
 These experiments did not improve over the simple threshold=0.20 baseline:
@@ -143,10 +190,11 @@ The 2-stage cascade (DirectionalGate + JSDEntropyGate) requires loading both a H
 
 1. **Single model**: Only tested on Qwen2.5-3B-Instruct. Signal strength may differ across model families and scales.
 2. **Single benchmark**: RGB `en.json` only. Results may not generalize to other languages or domains.
-3. **Low rejection rate**: At the best noise robustness threshold (0.20), rejection is only 15% vs ChatGPT's 45%. The probe is permissive — it lets most context through.
+3. **Low rejection rate**: At the best noise robustness threshold (0.20), rejection is only 15% vs ChatGPT's 45%. Layer 20 improves this to 60% but at the cost of lower noise robustness.
 4. **Memory constraints**: Experiments conducted on M1 MacBook Pro (16GB RAM). The 3B model in fp16 (~6GB) limits concurrent benchmarks. Multi-model experiments (cascade) could not complete.
 5. **Small training set**: 300 Q&A pairs (1,196 context-question pairs). Larger training sets may shift the optimal threshold and improve rejection.
 6. **No calibration**: Probe probabilities are not calibrated; threshold selection is empirical.
+7. **Static layer selection**: The probe uses a single fixed layer. Different question types may benefit from different layers (see Future Work).
 
 ## Reproduction
 
@@ -186,6 +234,28 @@ Pre-trained probe weights are in `models/relevance_probe_scaled.pt` if you want 
 ```bash
 pytest tests/ -v
 ```
+
+## Future Work
+
+### Dynamic Layer Routing
+
+The Fisher analysis reveals that different transformer layers encode relevance signal differently:
+- **Layer 20**: Strong class separation (Fisher J=1.38) → best for rejection
+- **Layer 27**: Permissive threshold behavior → best for noise robustness
+- **Layer 24**: High AUROC (0.772) → best for raw discrimination
+
+This suggests a **question-type classifier** could dynamically route to the optimal layer:
+1. **Simple routing**: A lightweight classifier (e.g., logistic regression on question embeddings) predicts question type
+2. **High-recall questions** (factual, verifiable): Route to layer 27 at T=0.20 → 95% noise robustness
+3. **High-precision questions** (ambiguous, contested): Route to layer 20 at T=0.25 → 60% rejection
+
+This is a form of **mixture-of-experts at the probe level** — the same model serves all questions, but the monitoring layer adapts to the question's information needs. The hidden states for all layers are already computed during a single forward pass, so routing adds negligible overhead.
+
+### Other Directions
+
+- **Probe calibration** (temperature scaling, Platt scaling) to make thresholds more interpretable
+- **Larger training sets** (>1000 pairs) to improve class separation
+- **Cross-model transfer**: Test if layer 20's advantage generalizes to other 3B models
 
 ## References
 

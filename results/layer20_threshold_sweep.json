@@ -1,0 +1,84 @@
+{
+  "layer": 20,
+  "probe": "relevance_probe_layer20.pt",
+  "thresholds": {
+    "0.2": {
+      "noise_0": 0.55,
+      "noise_06": 0.35,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.25": {
+      "noise_0": 0.7,
+      "noise_06": 0.55,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.3": {
+      "noise_0": 0.55,
+      "noise_06": 0.45,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.35": {
+      "noise_0": 0.7,
+      "noise_06": 0.5,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.4": {
+      "noise_0": 0.45,
+      "noise_06": 0.7,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.41": {
+      "noise_0": 0.5,
+      "noise_06": 0.4,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.42": {
+      "noise_0": 0.55,
+      "noise_06": 0.45,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.45": {
+      "noise_0": 0.45,
+      "noise_06": 0.55,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    },
+    "0.5": {
+      "noise_0": 0.45,
+      "noise_06": 0.55,
+      "rejection": 0.6,
+      "cf_detected": 2,
+      "cf_total": 20,
+      "cf_rate": 0.1
+    }
+  },
+  "best_threshold": 0.2,
+  "layer27_baseline": {
+    "threshold": 0.2,
+    "noise_0": 0.95,
+    "rejection": 0.15
+  }
+}
