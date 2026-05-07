@@ -93,8 +93,8 @@ def main():
               f"{rej['rejection_rate']:>9.1%} {cf_rate:>9.1%} ({cf_detected}/{cf_total})")
 
         # Remove hook before creating new gate
-        if gate._hook_handle:
-            gate._hook_handle.remove()
+        for h in getattr(gate, "_hook_handles", []):
+            h.remove()
 
     # Find sweet spot: noise@0 > 60% AND rejection > 40%
     print(f"\n  {'='*55}")
